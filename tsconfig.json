@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    /* 👇 Output */
+    "rootDir": "src",                        // Thư mục chứa file .ts
+    "outDir": "dist",                        // Nơi xuất file .js
+
+    /* 👇 Module & Target phù hợp Node.js */
+    "target": "ES2020",                      // Hỗ trợ async/await, optional chaining,...
+    "module": "commonjs",                    // Phù hợp Node.js (hoặc "nodenext" nếu dùng import/export thuần)
+    "moduleResolution": "node",              // Giải quyết module giống cách Node.js làm
+
+    /* 👇 Hỗ trợ Node.js APIs */
+    "lib": ["ES2020"],                       // Các tính năng mới trong JS
+    "types": ["node"],                       // Gợi ý kiểu cho Node.js
+
+    /* 👇 Kiểm tra & an toàn */
+    "strict": true,                          // Bắt lỗi chặt chẽ
+    "noImplicitAny": true,                   // Không cho biến thiếu kiểu
+    "esModuleInterop": true,                 // Cho phép import default từ thư viện JS
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true    ,                 // Bỏ qua kiểm tra thư viện ngoài (nhanh hơn)
+
+    /* Có thể bật thêm nếu bạn thích */
+    // "sourceMap": true,
+    // "declaration": true,
+
+    "resolveJsonModule": true,
+  },
+  "include": ["src"],
+  "exclude": ["node_modules"]
+}
